@@ -10,11 +10,7 @@
 
 4. Choose method I or II.
 
-## Method I. - Feature Request:
-
-Create a [Feature Request](https://github.com/fast4x/RiMusic/issues/new?assignees=&labels=enhancement&projects=&template=feature_request.yaml&title=%5BFeature%5D%3A+) and attach the strings.xml file to it.
-
-## Method II. - Fork:
+## Method I. - Fork:
 
 * Create the file app/src/main/res/values-XX/strings.xml
 
@@ -35,3 +31,8 @@ Create a [Feature Request](https://github.com/fast4x/RiMusic/issues/new?assignee
 * Commit changes...
 
 * Create pull request.
+
+
+## Method I. - Feature Request:
+
+Create a [Feature Request](https://github.com/fast4x/RiMusic/issues/new?assignees=&labels=enhancement&projects=&template=feature_request.yaml&title=%5BFeature%5D%3A+) and attach the strings.xml file to it.
