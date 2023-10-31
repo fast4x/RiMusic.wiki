@@ -6,7 +6,15 @@
 3. Translate the file strings.xml
 <img src="https://github.com/ikanakova/RiMusic/assets/38765251/3d7b22b5-27ae-43ea-acf4-bf51bcb7de51" width="50%" alt="translator">
 
-4. Create the file app/src/main/res/values-XX/strings.xml
+4. Choose method I or II.
+
+## Method I.:
+
+Create a [Feature Request](https://github.com/fast4x/RiMusic/issues/new?assignees=&labels=enhancement&projects=&template=feature_request.yaml&title=%5BFeature%5D%3A+) and attach the strings.xml file to it.
+
+## Method II.
+
+a. Create the file app/src/main/res/values-XX/strings.xml
 
    XX is a two-letter code [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
    
@@ -15,9 +23,12 @@
 ![create-strings1](https://github.com/ikanakova/RiMusic/assets/38765251/c06fa944-8e94-4f72-9942-4949ea8209da)
 ![create-strings2](https://github.com/ikanakova/RiMusic/assets/38765251/81ec4425-4c85-4534-bc68-cf7d0f48d61e)
 
+To do this you need to fork the repository:
 
-6. Copy all of the translated strings.xml file to an empty file file app/src/main/res/values-XX/strings.xml
+<img src="https://github.com/fast4x/RiMusic/assets/38765251/dd444d95-4bfb-492f-b24f-770227f66b99" width="50%" alt="fork">
 
-7. Commit changes...
+b. Copy all of the translated strings.xml file to an empty file file app/src/main/res/values-XX/strings.xml
 
-8. Open pull request.
+c. Commit changes...
+
+d. Create pull request.
