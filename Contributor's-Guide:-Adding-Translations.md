@@ -1,6 +1,6 @@
 ## Download and translation of strings.xml
 
-1. Download the file **app/src/main/res/values/strings.xml**
+1. Download the file **[app/src/main/res/values/strings.xml](https://github.com/fast4x/RiMusic/blob/master/app/src/main/res/values/strings.xml)**
   ![download-strings](https://github.com/ikanakova/RiMusic/assets/38765251/361c10e2-1d54-4053-bfe7-51563d3b8327)
 
 2. Download the app [XmlContentTranslator](https://github.com/SubtitleEdit/XmlContentTranslator).
@@ -10,7 +10,7 @@
 
 4. Choose method I or II.
 
-## Method I. - Fork:
+## Method I. - Fork repository and create file:
 
 * Create the file app/src/main/res/values-XX/strings.xml
 
@@ -33,6 +33,6 @@
 * Create pull request.
 
 
-## Method II. - Feature Request:
+## Method II. - Feature Request and upload file:
 
 Create a [Feature Request](https://github.com/fast4x/RiMusic/issues/new?assignees=&labels=enhancement&projects=&template=feature_request.yaml&title=%5BFeature%5D%3A+) and attach the strings.xml file to it.
