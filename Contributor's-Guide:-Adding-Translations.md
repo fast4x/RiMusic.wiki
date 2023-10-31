@@ -1,3 +1,5 @@
+## Download and translation of strings.xml
+
 1. Download the file **app/src/main/res/values/strings.xml**
   ![download-strings](https://github.com/ikanakova/RiMusic/assets/38765251/361c10e2-1d54-4053-bfe7-51563d3b8327)
 
@@ -8,11 +10,11 @@
 
 4. Choose method I or II.
 
-## Method I.:
+## Method I. - Feature Request:
 
 Create a [Feature Request](https://github.com/fast4x/RiMusic/issues/new?assignees=&labels=enhancement&projects=&template=feature_request.yaml&title=%5BFeature%5D%3A+) and attach the strings.xml file to it.
 
-## Method II.
+## Method II. - Fork:
 
 a. Create the file app/src/main/res/values-XX/strings.xml
 
