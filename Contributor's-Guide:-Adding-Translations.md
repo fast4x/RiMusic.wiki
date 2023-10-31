@@ -33,6 +33,6 @@
 * Create pull request.
 
 
-## Method I. - Feature Request:
+## Method II. - Feature Request:
 
 Create a [Feature Request](https://github.com/fast4x/RiMusic/issues/new?assignees=&labels=enhancement&projects=&template=feature_request.yaml&title=%5BFeature%5D%3A+) and attach the strings.xml file to it.
