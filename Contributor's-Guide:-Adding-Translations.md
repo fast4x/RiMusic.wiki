@@ -16,7 +16,7 @@ Create a [Feature Request](https://github.com/fast4x/RiMusic/issues/new?assignee
 
 ## Method II. - Fork:
 
-a. Create the file app/src/main/res/values-XX/strings.xml
+* Create the file app/src/main/res/values-XX/strings.xml
 
    XX is a two-letter code [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
    
@@ -25,12 +25,13 @@ a. Create the file app/src/main/res/values-XX/strings.xml
 ![create-strings1](https://github.com/ikanakova/RiMusic/assets/38765251/c06fa944-8e94-4f72-9942-4949ea8209da)
 ![create-strings2](https://github.com/ikanakova/RiMusic/assets/38765251/81ec4425-4c85-4534-bc68-cf7d0f48d61e)
 
-To do this you need to fork the repository:
+> [!IMPORTANT]
+> To do this you need to fork the repository:
 
 <img src="https://github.com/fast4x/RiMusic/assets/38765251/dd444d95-4bfb-492f-b24f-770227f66b99" width="50%" alt="fork">
 
-b. Copy all of the translated strings.xml file to an empty file file app/src/main/res/values-XX/strings.xml
+* Copy all of the translated strings.xml file to an empty file file app/src/main/res/values-XX/strings.xml
 
-c. Commit changes...
+* Commit changes...
 
-d. Create pull request.
+* Create pull request.
