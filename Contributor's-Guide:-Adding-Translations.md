@@ -28,7 +28,9 @@
 
 * Copy all of the translated strings.xml file to an empty file file app/src/main/res/values-XX/strings.xml
 * For a variant with emojies refer to that
+
 [Localization in Android - language specific folders](https://stackoverflow.com/questions/26375272/localization-in-android-language-specific-folders)
+
 [android-locales](https://github.com/championswimmer/android-locales)
 https://github.com/fast4x/RiMusic/discussions/92#discussioncomment-7728372
 
