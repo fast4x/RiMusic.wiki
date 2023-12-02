@@ -18,8 +18,8 @@
    
    > The language is defined by a two-letter [ISO 639-1](https://www.loc.gov/standards/iso639-2/php/code_list.php) language code, optionally followed by a two-letter [ISO 3166-1-alpha-2](https://www.iso.org/obp/ui/#iso:pub:PUB500001:en) region code (preceded by lowercase r).
 
-![create-strings1](https://github.com/ikanakova/RiMusic/assets/38765251/c06fa944-8e94-4f72-9942-4949ea8209da)
-![create-strings2](https://github.com/ikanakova/RiMusic/assets/38765251/81ec4425-4c85-4534-bc68-cf7d0f48d61e)
+[create-strings1](https://github.com/ikanakova/RiMusic/assets/38765251/c06fa944-8e94-4f72-9942-4949ea8209da)
+[create-strings2](https://github.com/ikanakova/RiMusic/assets/38765251/81ec4425-4c85-4534-bc68-cf7d0f48d61e)
 
 > [!IMPORTANT]
 > To do this you need to fork the repository:
@@ -29,9 +29,9 @@
 * Copy all of the translated strings.xml file to an empty file file app/src/main/res/values-XX/strings.xml
 * For a variant with emojies refer to that
 
-![Localization in Android - language specific folders](https://stackoverflow.com/questions/26375272/localization-in-android-language-specific-folders)
-![android-locales](https://github.com/championswimmer/android-locales)
-![https://github.com/fast4x/RiMusic/discussions/92#discussioncomment-7728372](Discussion)
+[Localization in Android - language specific folders](https://stackoverflow.com/questions/26375272/localization-in-android-language-specific-folders)
+[android-locales](https://github.com/championswimmer/android-locales)
+[https://github.com/fast4x/RiMusic/discussions/92#discussioncomment-7728372](Discussion)
 
 
 * Commit changes...
