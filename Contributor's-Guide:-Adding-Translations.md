@@ -27,11 +27,11 @@
 <img src="https://github.com/fast4x/RiMusic/assets/38765251/dd444d95-4bfb-492f-b24f-770227f66b99" width="50%" alt="fork">
 
 * Copy all of the translated strings.xml file to an empty file file app/src/main/res/values-XX/strings.xml
-* For a variant with emojies refer to that
+* For a variant with emojies refer to that :
 
-[Localization in Android - language specific folders](https://stackoverflow.com/questions/26375272/localization-in-android-language-specific-folders)
-[android-locales](https://github.com/championswimmer/android-locales)
-[https://github.com/fast4x/RiMusic/discussions/92#discussioncomment-7728372](Discussion)
+> [Localization in Android - language specific folders](https://stackoverflow.com/questions/26375272/localization-in-android-language-specific-folders)
+> [android-locales](https://github.com/championswimmer/android-locales)
+> [https://github.com/fast4x/RiMusic/discussions/92#discussioncomment-7728372](Discussion)
 
 
 * Commit changes...
