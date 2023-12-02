@@ -32,7 +32,7 @@
 
 > [android-locales](https://github.com/championswimmer/android-locales)
 
-> [Discussion](https://github.com/fast4x/RiMusic/discussions/92#discussioncomment-7728372)
+> [Discussion about it](https://github.com/fast4x/RiMusic/discussions/92#discussioncomment-7728372)
 
 
 * Commit changes...
