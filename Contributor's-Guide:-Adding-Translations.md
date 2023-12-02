@@ -6,7 +6,6 @@
 2. Download the app [XmlContentTranslator](https://github.com/SubtitleEdit/XmlContentTranslator).
 
 3. Translate the file strings.xml
-<img src="https://github.com/ikanakova/RiMusic/assets/38765251/3d7b22b5-27ae-43ea-acf4-bf51bcb7de51" width="50%" alt="translator">
 
 4. Choose method I or II.
 
