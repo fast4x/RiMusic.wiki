@@ -1,7 +1,7 @@
 ## Download and translation of strings.xml
 
 1. Download the file **[app/src/main/res/values/strings.xml](https://github.com/fast4x/RiMusic/blob/master/app/src/main/res/values/strings.xml)**
-  ![download-strings](https://github.com/ikanakova/RiMusic/assets/38765251/361c10e2-1d54-4053-bfe7-51563d3b8327)
+  [download-strings](https://github.com/ikanakova/RiMusic/assets/38765251/361c10e2-1d54-4053-bfe7-51563d3b8327)
 
 2. Download the app [XmlContentTranslator](https://github.com/SubtitleEdit/XmlContentTranslator).
 
