@@ -2,6 +2,8 @@
 
 * Go to [Crowdin](https://crowdin.com/project/rimusic/invite?h=73f0e6b64be1c64a8aebd467d286cf851925330) and help with the translations.
 
+> **_NOTE:_** You don't need to create a special account, you can sign in with e.g. a Github account.
+
 
 ## Missing language:
 
