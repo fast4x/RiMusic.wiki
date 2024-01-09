@@ -11,3 +11,8 @@ See:
 ### ❓ Why are there no plans to implement Google/YouTube login?
 
 ➡️ Implementing Google/YouTube login would require a Google tracker for authentication, which would invade the privacy of all users. In addition, it would probably not be possible to publish the app on F-Droid.
+<br>
+
+### ❓ How to play video?
+
+➡️ For now RiMusic not support video play.
