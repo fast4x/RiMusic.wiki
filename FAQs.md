@@ -1,6 +1,6 @@
 ### ❓ Why no longer show album art on the locksceen on Android since version 11?
 
-➡️ Android had that feature from Android 5 through Android 10. Android 11 removed it, without explanation and despite protest.
+➡️ This feature has not been available since Android 11. Android had that feature from Android 5 through Android 10. Android 11 removed it, without explanation and despite protest.
 
 See:
 - [article in 9to5Google](https://9to5google.com/2020/08/02/android-11-lockscreen-art/)
