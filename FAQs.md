@@ -16,3 +16,8 @@ See:
 ### ❓ How to play video?
 
 ➡️ For now RiMusic not support video play.
+
+
+### ❓ Why does it close after some time i have paused?
+
+➡️ It usually happens because it is closed by Android after a certain time. It is recommended to enable Invincible service, setting no restrictions for RiMusic.
