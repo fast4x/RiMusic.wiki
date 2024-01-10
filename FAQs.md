@@ -20,4 +20,4 @@ See:
 
 ### ❓ Why does it close after some time i have paused?
 
-➡️ It usually happens because it is closed by Android after a certain time. It is recommended to enable Invincible service, setting no restrictions for RiMusic.
+➡️ It usually happens because it is closed by Android after a certain time. It is recommended to enable Invincible service, setting no restrictions for RiMusic. This will keep it in memory even if it is not used for a long time.
