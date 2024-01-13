@@ -21,3 +21,43 @@ See:
 ### ❓ Why does it close after some time i have paused?
 
 ➡️ It usually happens because it is closed by Android after a certain time. It is recommended to enable Invincible service, setting no restrictions for RiMusic. This will keep it in memory even if it is not used for a long time.
+
+### ❓ What permission are required?
+➡️ 
+
+> **android.permission.INTERNET**
+>> _Needed to connect to the Internet_
+
+> **android.permission.ACCESS_NETWORK_STATE**
+>> _Needed to check state of internet connection_
+
+> **android.permission.POST_NOTIFICATIONS**
+>> _Needed to run as a service_
+
+> **android.permission.RECEIVE_BOOT_COMPLETED**
+>> _Needed to start as a service after a device reboot_
+
+> **android.permission.WAKE_LOCK**
+>> _Needed to prevent the device from going into suspension if you are listening to a song_
+
+> **android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS**
+>> _Needed to prevent the device from restricting battery use_
+
+> **android.permission.READ_EXTERNAL_STORAGE**
+>> _Needed, up to Android 10, in order to read the external folders to the space reserved for the application_
+
+> **android.permission.WRITE_EXTERNAL_STORAGE**
+>> _Needed, up to Android 10, in order to write on the external folders to the space reserved for the application_
+
+> **android.permission.FOREGROUND_SERVICE**
+>> _Needed to play music even if the screen is off or the app is closed_
+
+> **android.permission.READ_MEDIA_AUDIO**
+>> _Needed to read local songs_
+
+> **android.permission.RECORD_AUDIO**
+>> _Needed ONLY if you want to use the visualizer effect which is disabled by default. Permission is ONLY required if you enable the option from the settings._
+
+> **android.permission.MODIFY_AUDIO_SETTINGS**
+>> _Depends on **android.permission.RECORD_AUDIO** for only show the microphone settings page_
+
