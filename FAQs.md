@@ -55,7 +55,7 @@ See:
 >> _Needed to read local songs_
 
 > **android.permission.RECORD_AUDIO**
->> _Needed ONLY if you want to use the visualizer effect which is disabled by default. Permission is ONLY required if you enable the option from the settings._
+>> _Needed ONLY if you want to use the visualizer effect which is disabled by default. Permission is ONLY required if you enable the Visualizer option from the settings._
 
 > **android.permission.MODIFY_AUDIO_SETTINGS**
 >> _Depends on **android.permission.RECORD_AUDIO** for only show the microphone settings page_
