@@ -22,9 +22,8 @@ See:
 
 ➡️ It usually happens because it is closed by Android after a certain time. It is recommended to enable Invincible service, setting no restrictions for RiMusic. This will keep it in memory even if it is not used for a long time.
 
-### ❓ What permission are used?
+### ❓ What permissions are used?
 ➡️ 
-
 > **android.permission.INTERNET**
 >> _Needed to connect to the Internet_
 
