@@ -60,3 +60,12 @@ See:
 > **android.permission.MODIFY_AUDIO_SETTINGS**
 >> _Depends on **android.permission.RECORD_AUDIO** for only show the microphone settings page_
 
+
+### ❓ This song cannot be player due to server restrction?
+
+➡️ The song on YouTube is classified with the message "We recommend viewing to an adult audience". Requires confirmation of user acceptance to be reproduced.
+Currently this condition is not managed by RiMusic.
+
+### ❓ Is there a way to transfer playlist and favourites from ViMusic?
+
+➡️ It is simple, from ViMusic create the backup and import it from RIMusic with restore. Backup and Restore feature are on Database settings.
