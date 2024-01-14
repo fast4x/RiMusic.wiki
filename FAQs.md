@@ -61,7 +61,7 @@ See:
 >> _Depends on **android.permission.RECORD_AUDIO** for only show the microphone settings page_
 
 
-### ❓ This song cannot be player due to server restrction?
+### ❓ This song cannot be player due to server restriction?
 
 ➡️ The song on YouTube is classified with the message "We recommend viewing to an adult audience". Requires confirmation of user acceptance to be reproduced.
 Currently this condition is not managed by RiMusic.
