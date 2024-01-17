@@ -1,6 +1,6 @@
-### ❓ Why no longer show album art on the locksceen on Android since version 11?
+### ❓ Why does it no longer show album art on the lockscreen since Android 11?
 
-➡️ This feature has not been available since Android 11. Android had that feature from Android 5 through Android 10. Android 11 removed it, without explanation and despite protest.
+➡️ This feature has not been available since Android 11. Though present from Android 5 through 10, Android 11 removed it without explanation, despite protests.
 
 See:
 - [article in 9to5Google](https://9to5google.com/2020/08/02/android-11-lockscreen-art/)
@@ -10,17 +10,17 @@ See:
 
 ### ❓ Why are there no plans to implement Google/YouTube login?
 
-➡️ Implementing Google/YouTube login would require a Google tracker for authentication, which would invade the privacy of all users. In addition, it would probably not be possible to publish the app on F-Droid.
+➡️ Implementing Google/YouTube login would require a Google tracker for authentication, which would invade the privacy of all users. Additionally, it would likely not be possible to publish the app on F-Droid.
 
 
 ### ❓ How to play video?
 
-➡️ For now RiMusic not support video play.
+➡️ RiMusic currently does not support video playback.
 
 
-### ❓ Why does it close after some time i have paused?
+### ❓ Why does the app close automatically after I pause it for a while?
 
-➡️ It usually happens because it is closed by Android after a certain time. It is recommended to enable Invincible service, setting no restrictions for RiMusic. This will keep it in memory even if it is not used for a long time.
+➡️ This usually happens because Android automatically closes the app after a certain period of inactivity. To prevent this, we recommend enabling the Invincible Service and setting no restrictions for RiMusic. This will allow the app to stay in memory even if it's not actively used for a long time.
 
 ### ❓ What permissions are used?
 ➡️ 
@@ -61,11 +61,11 @@ See:
 >> _Depends on **android.permission.RECORD_AUDIO** for only show the microphone settings page_
 
 
-### ❓ This song cannot be player due to server restriction?
+### ❓ This song cannot be played due to server restriction?
 
-➡️ The song on YouTube is classified with the message "We recommend viewing to an adult audience". Requires confirmation of user acceptance to be reproduced.
-Currently this condition is not managed by RiMusic.
+➡️ If a song on YouTube is classified with the message "We recommend viewing to an adult audience", playing such songs requires user confirmation. RiMusic currently doesn't handle it.
 
-### ❓ Is there a way to transfer playlist and favourites from ViMusic?
 
-➡️ It is simple, from ViMusic create the backup and import it from RIMusic with restore. Backup and Restore feature are on Database settings.
+### ❓ Is there a way to transfer playlists and favourites from ViMusic?
+
+➡️ It's simple: create a backup from ViMusic and import it into RiMusic using the restore feature. Both backup and restore features are found within the Database settings.
