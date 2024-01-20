@@ -42,12 +42,6 @@ See:
 > **android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS**
 >> _Needed to prevent the device from restricting battery use_
 
-> **android.permission.READ_EXTERNAL_STORAGE**
->> _Needed, up to Android 10, in order to read the external folders to the space reserved for the application_
-
-> **android.permission.WRITE_EXTERNAL_STORAGE**
->> _Needed, up to Android 10, in order to write on the external folders to the space reserved for the application_
-
 > **android.permission.FOREGROUND_SERVICE**
 >> _Needed to play music even if the screen is off or the app is closed_
 
@@ -60,6 +54,11 @@ See:
 > **android.permission.MODIFY_AUDIO_SETTINGS**
 >> _Depends on **android.permission.RECORD_AUDIO** for only show the microphone settings page_
 
+> **android.permission.READ_EXTERNAL_STORAGE (REMOVED AND NOT NEEDED FROM VERSION 0.6.18)**
+>> _In order to read the external folders to the space reserved for the application_
+
+> **android.permission.WRITE_EXTERNAL_STORAGE (REMOVED REMOVED AND NOT NEEDED FROM VERSION 0.6.18)**
+>> _In order to write on the external folders to the space reserved for the application_
 
 ### ❓ This song cannot be played due to server restriction?
 
