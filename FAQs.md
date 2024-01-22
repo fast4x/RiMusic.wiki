@@ -80,8 +80,8 @@ See:
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/lock-closed.svg" width="20"> | lock/unlock ordering
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/ellipsis-horizontal.svg" width="20"> | menu playlist
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/search.svg" width="20"> | search in playlist
-⠀ | order by recent played
-⠀ | order by position
+<img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/icons/recent-played.svg" width="20"> | order by recently played
+<img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/icons/arrow-up-right.svg" width="20"> | order by position
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/trending-up.svg" width="20"> | order by most played
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/text.svg" width="20"> | order by title
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/person.svg" width="20"> | order by artist
