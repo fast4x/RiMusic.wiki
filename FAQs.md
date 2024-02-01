@@ -88,3 +88,8 @@ See:
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/arrow-up.svg" width="20"> | sort order asc/desc for all order option
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/add.svg" width="20"> | add in playlist
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/bookmark.svg" width="20"> | bookmark
+
+### ❓ Is RiMusic a legal app?
+
+➡️ The app is legal because it is opensource and uses APIs that are published by YouTube and YouTube Music. RiMusic is just one of thousands of apps that play music from YT.
+Remember that YT Music has many other features that in apps like RiMusic can not be added, just because those features are paid.
