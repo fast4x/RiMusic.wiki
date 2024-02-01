@@ -1,3 +1,8 @@
+### ❓ Is RiMusic a legal app?
+
+➡️ The app is legal because it is opensource and uses APIs that are published by YouTube and YouTube Music. RiMusic is just one of thousands of apps that play music from YT.
+Remember that YT Music has many other features that in apps like RiMusic can not be added, just because those features are paid.
+
 ### ❓ How often is a new version released?
 ➡️ It is generally released every Friday between 15:00 and 23:00 UTC
 
@@ -72,7 +77,3 @@ See:
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/add.svg" width="20"> | add in playlist
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/bookmark.svg" width="20"> | bookmark
 
-### ❓ Is RiMusic a legal app?
-
-➡️ The app is legal because it is opensource and uses APIs that are published by YouTube and YouTube Music. RiMusic is just one of thousands of apps that play music from YT.
-Remember that YT Music has many other features that in apps like RiMusic can not be added, just because those features are paid.
