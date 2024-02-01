@@ -1,3 +1,6 @@
+### ❓ How often is a new version released?
+➡️ It is generally released every Friday between 15:00 and 23:00 UTC
+
 ### ❓ Why does it no longer show album art on the lockscreen since Android 11?
 
 ➡️ This feature has not been available since Android 11. Though present from Android 5 through 10, Android 11 removed it without explanation, despite protests.
