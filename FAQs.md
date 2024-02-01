@@ -23,42 +23,22 @@ See:
 ➡️ This usually happens because Android automatically closes the app after a certain period of inactivity. To prevent this, we recommend enabling the Invincible Service and setting no restrictions for RiMusic. This will allow the app to stay in memory even if it's not actively used for a long time.
 
 ### ❓ What permissions are used?
-➡️ 
-> **android.permission.INTERNET**
->> _Needed to connect to the Internet_
-
-> **android.permission.ACCESS_NETWORK_STATE**
->> _Needed to check state of internet connection_
-
-> **android.permission.POST_NOTIFICATIONS**
->> _Needed to run as a service_
-
-> **android.permission.RECEIVE_BOOT_COMPLETED**
->> _Needed to start as a service after a device reboot_
-
-> **android.permission.WAKE_LOCK**
->> _Needed to prevent the device from going into suspension if you are listening to a song_
-
-> **android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS**
->> _Needed to prevent the device from restricting battery use_
-
-> **android.permission.FOREGROUND_SERVICE**
->> _Needed to play music even if the screen is off or the app is closed_
-
-> **android.permission.READ_MEDIA_AUDIO**
->> _Needed to read local songs_
-
-> **android.permission.RECORD_AUDIO**
->> _Needed ONLY if you want to use the visualizer effect which is disabled by default. Permission is ONLY required if you enable the Visualizer option from the settings. (For more information see https://developer.android.com/reference/android/media/audiofx/Visualizer)_
-
-> **android.permission.MODIFY_AUDIO_SETTINGS**
->> _Depends on **android.permission.RECORD_AUDIO** for only show the microphone settings page_
-
-> **android.permission.READ_EXTERNAL_STORAGE (REMOVED AND NOT NEEDED FROM VERSION 0.6.19)**
->> _In order to read the external folders to the space reserved for the application_
-
-> **android.permission.WRITE_EXTERNAL_STORAGE (REMOVED REMOVED AND NOT NEEDED FROM VERSION 0.6.19)**
->> _In order to write on the external folders to the space reserved for the application_
+| Permission| Why|
+| :-------- | :------- |
+**android.permission.INTERNET** | Needed to connect to the Internet
+**android.permission.ACCESS_NETWORK_STATE** | Needed to check state of internet connection
+**android.permission.POST_NOTIFICATIONS** | Needed to run as a service
+**android.permission.RECEIVE_BOOT_COMPLETED** | Needed to start as a service after a device reboot
+**android.permission.WAKE_LOCK** | Needed to prevent the device from going into suspension  you are listening to a song (if enabled Keep Screen On in settings)
+**android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS** | Needed to prevent the device from restricting battery use
+**android.permission.FOREGROUND_SERVICE** | Needed to play music even if the screen is off or the app is closed
+**android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK** | (ADDED FROM VERSION 0.6.20) Like **android.permission.FOREGROUND_SERVICE**
+**android.permission.FOREGROUND_SERVICE_DATA_SYNC** | (ADDED FROM VERSION 0.6.20) Needed to download songs
+**android.permission.READ_MEDIA_AUDIO** | Needed to read local songs
+**android.permission.RECORD_AUDIO** | Needed ONLY if you want to use the visualizer effect which is disabled by default. Permission is ONLY required if you enable the Visualizer option from the settings. (For more information see https://developer.android.com/reference/android/media/audiofx/Visualizer)
+**android.permission.MODIFY_AUDIO_SETTINGS** | Depends on **android.permission.RECORD_AUDIO** for only show the microphone settings page
+**android.permission.READ_EXTERNAL_STORAGE** | **(REMOVED AND NOT NEEDED FROM VERSION 0.6.19)** In order to read the external folders to the space reserved for the application
+**android.permission.WRITE_EXTERNAL_STORAGE** | **(REMOVED REMOVED AND NOT NEEDED FROM VERSION 0.6.19)** In order to write on the external folders to the space reserved for the application
 
 ### ❓ This song cannot be played due to server restriction?
 
