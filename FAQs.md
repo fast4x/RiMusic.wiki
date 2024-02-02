@@ -45,7 +45,7 @@ See:
 **android.permission.READ_MEDIA_AUDIO** | Needed to read local songs
 **android.permission.RECORD_AUDIO** | Needed ONLY if you want to use the visualizer effect which is disabled by default. Permission is ONLY required if you enable the Visualizer option from the settings. (For more information see https://developer.android.com/reference/android/media/audiofx/Visualizer)
 **android.permission.MODIFY_AUDIO_SETTINGS** | Depends on **android.permission.RECORD_AUDIO** for only show the microphone settings page
-**android.permission.REQUEST_INSTALL_PACKAGES** | Needed for in app check update and install directly
+**android.permission.REQUEST_INSTALL_PACKAGES** | (ADDED FROM VERSION 0.6.20) Needed for in app check update and install directly
 **android.permission.READ_EXTERNAL_STORAGE** | **(REMOVED AND NOT NEEDED FROM VERSION 0.6.19)** In order to read the external folders to the space reserved for the application
 **android.permission.WRITE_EXTERNAL_STORAGE** | **(REMOVED REMOVED AND NOT NEEDED FROM VERSION 0.6.19)** In order to write on the external folders to the space reserved for the application
 
