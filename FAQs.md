@@ -74,6 +74,6 @@ See:
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/text.svg" width="20"> | order by title
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/person.svg" width="20"> | order by artist
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/arrow-up.svg" width="20"> | sort order asc/desc for all order option
-<img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/add.svg" width="20"> | add in playlist
+<img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/add.svg" width="20"> | add in playlist or import playlist
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/bookmark.svg" width="20"> | bookmark
 
