@@ -1,14 +1,13 @@
-### ❓ Is RiMusic a legal app?
+### Is RiMusic a legal app?
 
-➡️ The app is legal because it is opensource and uses APIs that are published by YouTube and YouTube Music. RiMusic is just one of thousands of apps that play music from YT.
-Remember that YT Music has many other features that in apps like RiMusic can not be added, just because those features are paid.
+Yes, its legal because open source and using published APIs  by YouTube and YouTube Music. RiMusic is just one of thousands similar apps that play music from YouTube.
+RiMusic and similar apps can't add some features from YouTube Music that are paid.
 
-### ❓ How often is a new version released?
-➡️ It is generally released every Friday between 15:00 and 23:00 UTC
+### How often is a new version released?
+Weekly release every Friday 15:00~23:00 (UTC+0)
 
-### ❓ Why does it no longer show album art on the lockscreen since Android 11?
-
-➡️ This feature has not been available since Android 11. Though present from Android 5 through 10, Android 11 removed it without explanation, despite protests.
+### Why does it no longer show album art on the lockscreen since Android 11?
+This feature are unavailable since Android 11 above. Though present from Android 5 through 10, they decided to remove it without explanation from Android 11 and future version despite the protests.
 
 See:
 - [article in 9to5Google](https://9to5google.com/2020/08/02/android-11-lockscreen-art/)
@@ -16,51 +15,45 @@ See:
 - [comment at r/AndroidQuestions](https://www.reddit.com/r/AndroidQuestions/comments/xyqo0j/lockscreen_cover_art_for_android_12/) 
 
 
-### ❓ Why are there no plans to implement Google/YouTube login?
+### Why there are no plans to implement Google or YouTube login?
+Implementing Google or YouTube login would require a Google tracker for authentication, which would invade the privacy of all users. Additionally, the app wouldn't met requirements to be published in F-Droid.
 
-➡️ Implementing Google/YouTube login would require a Google tracker for authentication, which would invade the privacy of all users. Additionally, it would likely not be possible to publish the app on F-Droid.
-
-
-### ❓ How to play video?
-
-➡️ RiMusic currently does not support video playback.
+### How to play video?
+RiMusic currently does not support video playback, however RiMusic support audio playback.
 
 
-### ❓ Why does the app close automatically after I pause it for a while?
+### Why does the app close automatically after I pause it for a while?
+This usually happens because Android automatically closes the app after a certain period of inactivity.
+To prevent this behaviour, we recommend enabling the Invincible Service and Disable battery optimizations for RiMusic. This will allow the app to stay in memory even if it's not actively used for a long time.
 
-➡️ This usually happens because Android automatically closes the app after a certain period of inactivity. To prevent this, we recommend enabling the Invincible Service and setting no restrictions for RiMusic. This will allow the app to stay in memory even if it's not actively used for a long time.
-
-### ❓ What permissions are used?
+### What permissions are used?
 | Permission| Why|
 | :-------- | :------- |
 **android.permission.INTERNET** | Needed to connect to the Internet
 **android.permission.ACCESS_NETWORK_STATE** | Needed to check state of internet connection
 **android.permission.POST_NOTIFICATIONS** | Needed to run as a service
-**android.permission.RECEIVE_BOOT_COMPLETED** | Needed to start as a service after a device reboot
-**android.permission.WAKE_LOCK** | Needed to prevent the device from going into suspension  you are listening to a song (if enabled Keep Screen On in settings)
+**android.permission.RECEIVE_BOOT_COMPLETED** | Needed to start as a service after device reboot
+**android.permission.WAKE_LOCK** | Needed to prevent device from going into suspension when playing a song (if enabled Keep Screen On in settings)
 **android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS** | Needed to prevent the device from restricting battery use
-**android.permission.FOREGROUND_SERVICE** | Needed to play music even if the screen is off or the app is closed
-**android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK** | (ADDED FROM VERSION 0.6.20) Like **android.permission.FOREGROUND_SERVICE**
-**android.permission.FOREGROUND_SERVICE_DATA_SYNC** | (ADDED FROM VERSION 0.6.20) Needed to download songs
+**android.permission.FOREGROUND_SERVICE** | Needed to play music even when the screen goes off or the app is closed
+**android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK** | (ADDED SINCE 0.6.20) Similar to **android.permission.FOREGROUND_SERVICE**
+**android.permission.FOREGROUND_SERVICE_DATA_SYNC** | (ADDED SINCE 0.6.20) Needed to download songs
 **android.permission.READ_MEDIA_AUDIO** | Needed to read local songs
-**android.permission.RECORD_AUDIO** | Needed ONLY if you want to use the visualizer effect which is disabled by default. Permission is ONLY required if you enable the Visualizer option from the settings. (For more information see https://developer.android.com/reference/android/media/audiofx/Visualizer)
-**android.permission.MODIFY_AUDIO_SETTINGS** | Depends on **android.permission.RECORD_AUDIO** Needed for only show the microphone settings page
-**android.permission.READ_EXTERNAL_STORAGE** | In order to read local music up to Android 12
-**android.permission.WRITE_EXTERNAL_STORAGE** | **(REMOVED REMOVED AND NOT NEEDED FROM VERSION 0.6.19)** In order to write on the external folders to the space reserved for the application
+**android.permission.RECORD_AUDIO** | Needed ONLY if you want to use visualizer effect (disabled by default). Permission required ONLY when you enable the Visualizer option from the settings. (More information in [Visualizer \| Android Developers](https://developer.android.com/reference/android/media/audiofx/Visualizer])
+**android.permission.MODIFY_AUDIO_SETTINGS** | Needed to only show the microphone settings page. Depends on **android.permission.RECORD_AUDIO**
+**android.permission.READ_EXTERNAL_STORAGE** | Needed to read local music up to Android 12
+**android.permission.WRITE_EXTERNAL_STORAGE** | **(REMOVED SINCE 0.6.19)** <s>Needed to write on the external folders to the space reserved for the application</s>
 
-### ❓ This song cannot be played due to server restriction?
+### This song cannot be played due to server restriction?
+If song from YouTube is classified with this message, "We recommend viewing to an adult audience", playing such songs requires user confirmation that RiMusic currently couldn't handle it.
 
-➡️ If a song on YouTube is classified with the message "We recommend viewing to an adult audience", playing such songs requires user confirmation. RiMusic currently doesn't handle it.
 
+### Is there a way to transfer playlists and favourites from ViMusic?
+Yes, create a backup from ViMusic then import it into RiMusic using the restore feature. Both backup and restore features are found within the Database settings.
 
-### ❓ Is there a way to transfer playlists and favourites from ViMusic?
-
-➡️ It's simple: create a backup from ViMusic and import it into RiMusic using the restore feature. Both backup and restore features are found within the Database settings.
-
-### ❓ Icon explanation
-
+### Icon explanation
 | Icon | Meaning |
-| :-------- | :------- |
+| :-------: | :------- |
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/download.svg" width="20"> | download all
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/outline/download-outline.svg" width="20"> | remove all downloaded
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/icons/enqueue.svg" width="20"> | enqueue
