@@ -69,4 +69,5 @@ Yes, create a backup from ViMusic then import it into RiMusic using the restore 
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/arrow-up.svg" width="20"> | sort order asc/desc for all order option
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/add.svg" width="20"> | add in playlist or import playlist
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/bookmark.svg" width="20"> | bookmark
+<img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/locate.svg" width="20"> | locate now playing song in playlists
 
