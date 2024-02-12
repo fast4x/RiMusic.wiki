@@ -42,7 +42,7 @@ To prevent this behaviour, we recommend enabling the Invincible Service and Disa
 **android.permission.RECORD_AUDIO** | Needed ONLY if you want to use visualizer effect (disabled by default). Permission required ONLY when you enable the Visualizer option from the settings. (More information in [Visualizer \| Android Developers](https://developer.android.com/reference/android/media/audiofx/Visualizer])
 **android.permission.MODIFY_AUDIO_SETTINGS** | Needed to only show the microphone settings page. Depends on **android.permission.RECORD_AUDIO**
 **android.permission.READ_EXTERNAL_STORAGE** | Needed to read local music up to Android 12
-**android.permission.WRITE_EXTERNAL_STORAGE** | **(REMOVED SINCE 0.6.19)** <s>Needed to write on the external folders to the space reserved for the application</s>
+**android.permission.WRITE_EXTERNAL_STORAGE** | Needed to download song up to Android 11
 
 ### This song cannot be played due to server restriction?
 If song from YouTube is classified with this message, "We recommend viewing to an adult audience", playing such songs requires user confirmation that RiMusic currently couldn't handle it.
