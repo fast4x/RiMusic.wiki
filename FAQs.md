@@ -61,11 +61,11 @@ Yes, create a backup from ViMusic then import it into RiMusic using the restore 
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/lock-closed.svg" width="20"> | lock/unlock ordering
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/ellipsis-horizontal.svg" width="20"> | menu playlist
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/search.svg" width="20"> | search in playlist
-<img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/icons/recent-played.svg" width="20"> | order by recently played
-<img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/icons/arrow-up-right.svg" width="20"> | order by position
-<img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/trending-up.svg" width="20"> | order by most played
-<img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/text.svg" width="20"> | order by title
-<img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/person.svg" width="20"> | order by artist
+<img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/icons/recent-played.svg" width="20"> | order by recently played, From version 0.6.22 replaced by the sort menu
+<img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/icons/arrow-up-right.svg" width="20"> | order by position, From version 0.6.22 replaced by the sort menu
+<img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/trending-up.svg" width="20"> | order by most played, From version 0.6.22 replaced by the sort menu
+<img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/text.svg" width="20"> | order by title, From version 0.6.22 replaced by the sort menu
+<img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/person.svg" width="20"> | order by artist, From version 0.6.22 replaced by the sort menu
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/arrow-up.svg" width="20"> | sort order asc/desc for all order option
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/add.svg" width="20"> | add in playlist or import playlist
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/bookmark.svg" width="20"> | bookmark
