@@ -3,6 +3,9 @@
 Yes, its legal because open source and using published APIs  by YouTube and YouTube Music. RiMusic is just one of thousands similar apps that play music from YouTube.
 RiMusic and similar apps can't add some features from YouTube Music that are paid.
 
+### RiMusic processes personal data?
+NOT, RiMusic does not process or save personal data of any kind
+
 ### How often is a new version released?
 Weekly release every Friday 15:00~23:00 (UTC+0)
 
