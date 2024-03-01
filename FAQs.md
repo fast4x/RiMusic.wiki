@@ -74,3 +74,8 @@ Yes, create a backup from ViMusic then import it into RiMusic using the restore 
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/bookmark.svg" width="20"> | bookmark
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/locate.svg" width="20"> | locate now playing song in playlists
 
+### Why does Android Auto not see RiMusic?
+Check that RiMusic has auto Android support enabled on the Other/Misc settings page. 
+Check that Android Auto has developer options enabled, you can click 10 times in a row on the version number at the bottom of the page.
+Check the top three-dot menu for Developer Options, click and then click Unknown Sources again.
+Last step, from the main page of Android Auto settings, click on manage app startup and enable RiMusic.
