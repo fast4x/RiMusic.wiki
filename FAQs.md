@@ -81,6 +81,6 @@ Check the top three-dot menu for Developer Options, click and then click Unknown
 Last step, from the main page of Android Auto settings, click on manage app startup and enable RiMusic.
 
 ### What is the csv file structure for importing a playlist in Library?
-First line contain titles fields PlaylistBrowseId;PlaylistName;MediaId;Title;Artists;Duration;ThumbnailUrl
-Other lines contains data fields to import, all fields are separated by ;
+First line contain titles fields **PlaylistBrowseId;PlaylistName;MediaId;Title;Artists;Duration;ThumbnailUrl** 
+Other lines contains data fields to import, **all fields are separated by ;** 
 CSV files is a text file and can create/edit with text editor or any spreadsheet editor.
