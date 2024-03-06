@@ -84,3 +84,6 @@ Last step, from the main page of Android Auto settings, click on manage app star
 First line contain titles fields **PlaylistBrowseId;PlaylistName;MediaId;Title;Artists;Duration;ThumbnailUrl** 
 Other lines contains data fields to import, **all fields are separated by ;** 
 CSV files is a text file and can create/edit with text editor or any spreadsheet editor.
+
+### Where can find free proxy list?
+https://geonode.com/free-proxy-list
