@@ -19,10 +19,10 @@ See:
 
 
 ### Why there are no plans to implement Google or YouTube login?
-Implementing Google or YouTube login would require a Google tracker for authentication, which would invade the privacy of all users. Additionally, the app wouldn't met requirements to be published in F-Droid.
+Implementing Google or YouTube login would require a Google tracker for authentication, which would invade the privacy of all users. Additionally, the app wouldn't meet the requirements to be published in F-Droid.
 
 ### How to play video?
-RiMusic currently does not support video playback, however RiMusic support audio playback.
+RiMusic currently does not support video playback, however RiMusic does support audio playback.
 
 
 ### Why does the app close automatically after I pause it for a while?
