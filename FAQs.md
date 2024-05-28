@@ -1,6 +1,6 @@
 ### Is RiMusic a legal app?
 
-Yes, its legal because open source and using published APIs  by YouTube and YouTube Music. RiMusic is just one of thousands similar apps that play music from YouTube.
+Yes, it is legal because it is open source and using published APIs  by YouTube and YouTube Music. RiMusic is just one of thousands similar apps that play music from YouTube.
 RiMusic and similar apps can't add some features from YouTube Music that are paid.
 
 ### RiMusic processes personal data?
