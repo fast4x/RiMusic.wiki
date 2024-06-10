@@ -76,10 +76,13 @@ Yes, create a backup from ViMusic then import it into RiMusic using the restore 
 <img src="https://raw.githubusercontent.com/fast4x/RiMusic/master/assets/ionicons/locate.svg" width="20"> | locate now playing song in playlists
 
 ### Why does Android Auto not see RiMusic?
-Check that RiMusic has auto Android support enabled on the Hamburger menu (top right corner in the main page) -> Settings -> Miscellaneous tab -> Android Auto section.
-Check that Android Auto has developer options enabled. Go to the "Settings" app on your phone, search for "Android Auto", open the first search result, click 10 times in a row on the version number at the bottom of the page.
-Then click the three-dot menu in the top right corner -> Developer Settings -> check "Unknown sources" again.
-Go back to the main page of Android Auto settings, click on "Customize launcher", check RiMusic.
+
+Follow this steps:
+
+* Check that RiMusic has auto Android support enabled on the Hamburger menu (top right corner in the main page) -> Settings -> Miscellaneous tab -> Android Auto section.
+* Check that Android Auto has developer options enabled. Go to the "Settings" app on your phone, search for "Android Auto", open the first search result, click 10 times in a row on the version number at the bottom of the page.
+* Then click the three-dot menu in the top right corner -> Developer Settings -> check "Unknown sources" again.
+* Go back to the main page of Android Auto settings, click on "Customize launcher", check RiMusic.
 If RiMusic doesn't appear, disconnect the phone from your car, close everything, and open the Android Auto settings again.
 
 ### What is the csv file structure for importing a playlist in Library?
