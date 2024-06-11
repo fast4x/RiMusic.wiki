@@ -79,7 +79,7 @@ Yes, create a backup from ViMusic then import it into RiMusic using the restore 
 
 Follow this steps:
 
-* Check that RiMusic has auto Android support enabled on the Hamburger menu (top right corner in the main page) -> Settings -> Miscellaneous tab -> Android Auto section.
+* Check that RiMusic has Android Auto support enabled. Go to the Hamburger menu (top right corner in the main page) -> Settings -> Miscellaneous tab -> Android Auto section.
 * Check that Android Auto has developer options enabled. Go to the "Settings" app on your phone, search for "Android Auto", open the first search result, click 10 times in a row on the version number at the bottom of the page.
 * Then click the three-dot menu in the top right corner -> Developer Settings -> check "Unknown sources"
 * Go back to the main page of Android Auto settings, click on "Customize launcher", check RiMusic.
