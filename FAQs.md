@@ -2,14 +2,14 @@ Information about how to use a feature can be found at [How to use the app](http
 
 ### Is RiMusic a legal app?
 
-Yes, it is legal because it is open source and using published APIs  by YouTube and YouTube Music. RiMusic is just one of thousands similar apps that play music from YouTube.
+Yes, it is legal because it is open source and using published APIs by YouTube and YouTube Music. RiMusic is just one of thousands similar apps that play music from YouTube.
 RiMusic and similar apps can't add some features from YouTube Music that are paid.
 
-### RiMusic processes personal data?
-NOT, RiMusic does not process or save personal data of any kind
+### Is RiMusic processing personal data?
+NO, RiMusic does not process or save personal data of any kind.
 
 ### How often is a new version released?
-Weekly release every Friday 15:00~23:00 (UTC+0)
+There is a weekly release every Friday 15:00~23:00 (UTC+0).
 
 ### Why does it no longer show album art on the lockscreen since Android 11?
 This feature are unavailable since Android 11 above. Though present from Android 5 through 10, they decided to remove it without explanation from Android 11 and future version despite the protests.
@@ -20,7 +20,7 @@ See:
 - [comment at r/AndroidQuestions](https://www.reddit.com/r/AndroidQuestions/comments/xyqo0j/lockscreen_cover_art_for_android_12/) 
 
 
-### Why there are no plans to implement Google or YouTube login?
+### Why are there no plans to implement Google or YouTube login?
 Implementing Google or YouTube login would require a Google tracker for authentication, which would invade the privacy of all users. Additionally, the app wouldn't meet the requirements to be published in F-Droid.
 
 ### How to play video?
