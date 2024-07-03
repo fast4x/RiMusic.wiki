@@ -1,0 +1,1 @@
+This page contains information about how to use certain features of the app.
