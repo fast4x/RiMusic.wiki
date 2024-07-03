@@ -1,3 +1,5 @@
+Information about how to use a feature can be found at [How to use the app](https://github.com/fast4x/RiMusic/wiki/How-to-use-the-app).
+
 ### Is RiMusic a legal app?
 
 Yes, it is legal because it is open source and using published APIs  by YouTube and YouTube Music. RiMusic is just one of thousands similar apps that play music from YouTube.
