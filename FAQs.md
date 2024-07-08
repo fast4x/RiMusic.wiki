@@ -5,6 +5,10 @@ Information about how to use a feature can be found at [How to use the app](http
 Yes, it is legal because it is open source and using published APIs by YouTube and YouTube Music. RiMusic is just one of thousands similar apps that play music from YouTube.
 RiMusic and similar apps can't add some features from YouTube Music that are paid.
 
+### How can I get access to Songs downloaded by RiMusic outside of the app?
+
+RiMusic only downloads to an internal cache location such that downloaded music can only be accessed via the app. There are no plans to change this as RiMusic is not a downloader but a music streaming player.
+
 ### Is RiMusic processing personal data?
 NO, RiMusic does not process or save personal data of any kind.
 
