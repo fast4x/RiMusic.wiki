@@ -53,7 +53,6 @@ To prevent this behaviour, we recommend enabling the Invincible Service and Disa
 **android.permission.READ_EXTERNAL_STORAGE** | Needed to read local music up to Android 12
 **android.permission.WRITE_EXTERNAL_STORAGE** | Needed to download song up to Android 11
 **android.permission.READ_MEDIA_VISUAL_USER_SELECTED** | Needed for selecting playlist file to import in Library up to Android 13
-**android.intent.action.MEDIA_BUTTON** | (ADDED SINCE 0.6.43) Needed for manage media button controls from connected devices
 
 ### This song cannot be played due to server restriction?
 If song from YouTube is classified with this message, "We recommend viewing to an adult audience", playing such songs requires user confirmation that RiMusic currently couldn't handle it.
