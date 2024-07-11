@@ -96,5 +96,16 @@ First line contain titles fields **PlaylistBrowseId;PlaylistName;MediaId;Title;A
 Other lines contains data fields to import, **all fields are separated by ;** 
 CSV files is a text file and can create/edit with text editor or any spreadsheet editor.
 
+### How do I get log files in case of a crash?
+RiMusic has an internal logging mechanism which records (once enabled) crashes.
+To get the crash log do the following steps:
+1. Go to `Settings > Miscellaneous > Debug`.
+2. Enable "Enable debug logs". 
+3. Restart the app.
+4. Try to reproduce the bug. 
+5. Return to the same position in settings and copy the crash log to clipboard with the corresponding button.
+
+You cannot use this method to retrieve crash logs that occurred before the debug setting was activated.
+
 ### Where can find free proxy list?
 https://geonode.com/free-proxy-list
