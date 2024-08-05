@@ -107,6 +107,14 @@ To get the crash log do the following steps:
 
 You cannot use this method to retrieve crash logs that occurred before the debug setting was activated.
 
+### Breaking Changes in 0.6.46
+
+There are now different [product flavors](https://developer.android.com/reference/tools/gradle-api/8.1/com/android/build/api/dsl/ProductFlavor) of RiMusic. The reason for this is that the app is now available from the accrescent app store which supports [unattended updates](https://accrescent.app/features#unattended-updates). So the variant for this app store does not have the "Enable automatic update check" button in the settings.
+
+This also means that for all version before the (currently upcomming) version 0.6.47, updating via in-app update check will fail, as the apk now has a new name. This means that updating to the latest version has to be done manually with all versions up until 0.6.46.
+
+Also see https://github.com/fast4x/RiMusic/issues/3066.
+
 ### Where can find free proxy list?
 https://geonode.com/free-proxy-list
 
