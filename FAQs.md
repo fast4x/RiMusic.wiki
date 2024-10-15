@@ -48,7 +48,7 @@ To prevent this behaviour, we recommend enabling the Invincible Service and Disa
 **android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK** | (ADDED SINCE 0.6.20) Similar to **android.permission.FOREGROUND_SERVICE**
 **android.permission.FOREGROUND_SERVICE_DATA_SYNC** | (ADDED SINCE 0.6.20) Needed to download songs
 **android.permission.READ_MEDIA_AUDIO** | Needed to read local songs
-**android.permission.RECORD_AUDIO** | Needed ONLY if you want to use visualizer effect (disabled by default). Permission required ONLY when you enable the Visualizer option from the settings. (More information in [Visualizer \| Android Developers](https://developer.android.com/reference/android/media/audiofx/Visualizer])
+**android.permission.RECORD_AUDIO** | Needed ONLY if you want to use visualizer effect (disabled by default). Permission required ONLY when you enable the Visualizer option from the settings. (More information in [Visualizer \| Android Developers](https://developer.android.com/reference/android/media/audiofx/Visualizer)
 **android.permission.MODIFY_AUDIO_SETTINGS** | Needed to only show the microphone settings page. Depends on **android.permission.RECORD_AUDIO**
 **android.permission.READ_EXTERNAL_STORAGE** | Needed to read local music up to Android 12
 **android.permission.WRITE_EXTERNAL_STORAGE** | Needed to download song up to Android 11
