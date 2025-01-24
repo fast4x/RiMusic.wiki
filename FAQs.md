@@ -24,8 +24,14 @@ See:
 - [comment at r/AndroidQuestions](https://www.reddit.com/r/AndroidQuestions/comments/xyqo0j/lockscreen_cover_art_for_android_12/) 
 
 
-### Why are there no plans to implement Google or YouTube login?
-Implementing Google or YouTube login would require a Google tracker for authentication, which would invade the privacy of all users. Additionally, the app wouldn't meet the requirements to be published in F-Droid.
+### This is the format for the Enternal Playlists csv.
+Track Name;Artist Name(s);Album Name;Track Duration (ms);Explicit
+
+### How to Import Playlists from Spotify
+1) open https://exportify.app/ and select 'English' Language (THIS IS IMPORTANT).
+2) Export the spotify playlist you want and Download the .csv file.
+3) Import the .csv in RiMusic
+4) Open the Imported Playlist and Let it Finish Matching the Songs
 
 ### How to play video?
 RiMusic currently does not support video playback, however RiMusic does support audio playback.
