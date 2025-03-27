@@ -1,14 +1,5 @@
 Information about how to use a feature can be found at [How to use the app](https://github.com/fast4x/RiMusic/wiki/How-to-use-the-app).
 
-### Is RiMusic a legal app?
-
-Yes, it is legal because it is open source and using published APIs by YouTube and YouTube Music. RiMusic is just one of thousands similar apps that play music from YouTube.
-RiMusic and similar apps can't add some features from YouTube Music that are paid.
-
-### How can I get access to Songs downloaded by RiMusic outside of the app?
-
-RiMusic only downloads to an internal cache location such that downloaded music can only be accessed via the app. There are no plans to change this as RiMusic is not a downloader but a music streaming player.
-
 ### Is RiMusic processing personal data?
 NO, RiMusic does not process or save personal data of any kind.
 
@@ -59,10 +50,6 @@ To prevent this behaviour, we recommend enabling the Invincible Service and Disa
 **android.permission.READ_EXTERNAL_STORAGE** | Needed to read local music up to Android 12
 **android.permission.WRITE_EXTERNAL_STORAGE** | Needed to download song up to Android 11
 **android.permission.READ_MEDIA_VISUAL_USER_SELECTED** | Needed for selecting playlist file to import in Library up to Android 13
-
-### This song cannot be played due to server restriction?
-If song from YouTube is classified with this message, "We recommend viewing to an adult audience", playing such songs requires user confirmation that RiMusic currently couldn't handle it.
-
 
 ### Is there a way to transfer playlists and favourites from ViMusic?
 Yes, create a backup from ViMusic then import it into RiMusic using the restore feature. Both backup and restore features are found within the Database settings.
